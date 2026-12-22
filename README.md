@@ -32,3 +32,6 @@
   btw...
 </div>
 <br>
+
+![GitHub stats](https://github-readme-stats-delta-weld-45.vercel.app/api?username=mannyunchain3d&show_icons=true&hide_title=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats-delta-weld-45.vercel.app/api/top-langs/?username=mannyunchain3d&layout=compact&theme=tokyonight)
